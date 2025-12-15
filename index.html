@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IceCream</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="logo">
+          <img src="./images/scoop.png" alt="logo" />
+        </div>
+
+        <nav class="nav-desktop">
+          <ul>
+            <li>Menu</li>
+            <li>About</li>
+            <li>Contact</li>
+          </ul>
+        </nav>
+
+        <div class="menu-icon" id="open-menu">
+          <i class="ri-menu-2-line"></i>
+        </div>
+
+        <nav class="nav-mobile" id="mobile-nav">
+          <ul>
+            <li>Menu</li>
+            <li>About</li>
+            <li>Contact</li>
+          </ul>
+
+          <div class="close" id="close-menu">
+            <i class="ri-close-large-line"></i>
+          </div>
+        </nav>
+      </header>
+
+      <div class="herosection">
+        <h1>Order Your Favorite Ice Cream</h1>
+        <p>
+          Premium ice cream delivered to your doorstep. Fresh, delicious, and
+          made with love!
+        </p>
+      </div>
+      <section class="topside">
+        <div class="customer-box" id="customer-box">
+          <div class="topext">
+            <div class="icon">
+              <i class="ri-user-line"></i>
+            </div>
+            <div class="custcontainer">
+              <h3>Customer Details</h3>
+              <p>Let us know where to deliver</p>
+            </div>
+          </div>
+          <div class="inpgrp">
+            <label>Your Name</label>
+            <input
+              id="customer-name"
+              type="text"
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          <div class="inpgrp">
+            <label>Delivery Address</label>
+            <input
+              id="customer-address"
+              type="text"
+              placeholder="Enter your delivery address"
+            />
+          </div>
+        </div>
+
+        <div class="summary-box" id="summary-box">
+          <div class="topext">
+            <div class="icon">
+              <i class="ri-shopping-bag-3-line"></i>
+            </div>
+            <div class="custcontainer">
+              <h3>Order Summary</h3>
+              <p>Your selections</p>
+            </div>
+          </div>
+
+          <div id="empty-state" class="empty">
+            <div class="images">
+              <img src="./images/cream.png" class="cream" />
+            </div>
+            <p>No items selected yet</p>
+            <small>Start adding your favorite flavors!</small>
+          </div>
+
+          <div id="order-items" class="order-items"></div>
+
+          <div class="total-row">
+            <span>Total</span>
+            <span id="total-price">$0.00</span>
+          </div>
+
+          <button id="place-order" disabled class="place-btn disabled">
+            <i class="ri-truck-line"></i>
+            Place Order
+          </button>
+
+          <small id="info-text"
+            >Please fill in all details and select at least one flavor</small
+          >
+        </div>
+      </section>
+
+      <section class="flavors-box">
+        <h2>Choose Your Flavors</h2>
+        <p>Select your favorite ice cream flavors</p>
+
+        <div id="flavor-list" class="flavor-grid">
+          <div class="creamCard" data-name="Classic Vanilla" data-price="30">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+          <div class="creamCard">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+          <div class="creamCard">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+          <div class="creamCard">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+          <div class="creamCard">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+          <div class="creamCard">
+            <div class="wrap">
+              <div class="image">
+                <img src="./images/cream.png" alt="cream" />
+              </div>
+              <div class="creamname">
+                <h4>Classic Vanilla</h4>
+                <p>Timeless and creamy</p>
+                <h3>$30</h3>
+              </div>
+            </div>
+            <div class="cardbtnwrapper">
+              <div class="qty-btn">-</div>
+              <button class="carbtn">0</button>
+              <div class="qty-btn">+</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
